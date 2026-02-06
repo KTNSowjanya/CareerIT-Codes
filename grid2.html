@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid 2 Practise</title>
+     <style>
+        body{
+            display:flex;
+            justify-content: center;
+            align-items:center
+        }
+            *{
+                margin:0%;
+                padding:0px;
+                box-sizing: border-box;
+            }
+            .parent{
+                display:grid;
+                gap:10px;
+                grid-template-columns:  25% 25% 25% 25%;
+                grid-template-rows:  10% 25% 50% 10%;
+                text-align: center;
+
+                color: light red;
+                height: 70vh;
+                width: auto;         
+                margin: auto;
+                padding:60px;
+                border-color: 5px solid gray;
+                border-radius: 0px 10px ;
+                color:white;
+            }
+            .header{
+                border:5px solid green;
+                border-radius:  10px ;
+                background-color: red;
+                grid-column: 1/5;
+                grid-row: 1/2; 
+                text-align
+            }
+            .smallleft{
+                background-color:  red;
+                grid-column: 1/2;
+                grid-row: 2/3;
+                width:auto;
+                border:3px solid green;
+                border-radius:  10px ;
+
+            }
+            .smallcenter{
+                background-color: red;
+                grid-column: 2/3;
+                grid-row: 2/3;
+                width:auto;
+                border:3px solid green;
+                border-radius:  10px ;
+
+            }
+             .smallright{
+                background-color:red;
+                grid-column: 3/4;
+                grid-row: 2/3;
+                width:auto;
+                border:3px solid green;
+                border-radius:  10px ;
+
+            }
+
+            .sidebar{
+               background-color:red;
+                grid-column: 4/5;
+                grid-row: 2/4;
+                border:3px solid green;
+                border-radius:  10px ;
+            }
+            .maincontent{
+                background-color:red;
+                grid-column: 1/4;
+                grid-row: 3/4;
+                border:3px solid green;
+                border-radius:  10px ;
+            }
+            .footer{
+                background-color:red;
+                grid-column: 1/5;
+                grid-row: 4/5;
+                border:3px solid green;
+                border-radius:  10px ;
+            }
+            .header,
+            .search,
+            .leftsidebar,
+            .middlecolumn,
+            .rightsidebar{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+         </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="header">Header</div>
+            <div class="smallleft">smallbox</div>
+            <div class="smallcenter">smallbox</div>
+            <div class="smallright">smallbox</div>
+            <div class="sidebar">sideBar</div>
+            <div class="maincontent">maincontent</div>
+            <div class="footer">footer</div>
+        </div>
+    </body>
+</html>

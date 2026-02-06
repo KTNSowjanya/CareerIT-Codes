@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<head>
+    <title>Relative Absolute Position</title>
+    <style>
+    .common{
+        width: 200px;
+        height:100px;
+        border: 1px solid red;
+        color:white;
+        margin:20px;
+    }
+    .c1{
+        background-color: purple;
+        position: absolute;
+        left:135px;
+        bottom:200px;
+        z-index: 200;
+        
+    }
+    .c2{
+        background-color: blue;
+        position: absolute;
+        left:110px;
+        bottom:250px;
+        z-index: 100;
+    }
+    .c3{
+        background-color: maroon;
+        position:absolute;
+        left:80px;
+        bottom:300px;
+        z-index:12;
+        
+    }
+    .c4{
+        background-color: black;
+        position:absolute;
+        left:40px;
+        bottom:370px;
+        z-index:9;
+    }
+    .c5{
+        background-color: orangered;
+        position:absolute;
+        left:20px;
+        bottom:400px;
+
+    } 
+    </style>
+</head>
+
+<body>
+        <div class="common c1">1</div>
+        <div class="common c2">2</div>
+        <div class="common c3">3</div>
+        <div class="common c4">4</div>
+        <div class="common c5">5</div>
+        
+    </div>
+
+</body>

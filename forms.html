@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms</title>
+    </head>
+    <body>
+        <table>
+            <form></form>
+        <tr>
+            <td>first name</td>
+            <td><input type="text" name="fname"></td>        
+            <td><span>enter valid first name</span></td>
+        </tr>
+       <tr>
+            <td>last name</td>
+            <td><input type="text" name="lname"></td>        
+            <td><span>enter valid last name</span></td>
+        </tr>
+          <tr>
+            <td>password</td>
+            <td><input type="password" name="pwd"></td>        
+            <td><span>enter valid password</span></td>
+        </tr>
+          <tr>
+            <td>Email</td>
+            <td><input type="email" name="emaill"></td>        
+            <td><span>enter valid email</span></td>
+        </tr>
+         <tr>
+            <td>Age</td>
+            <td><input type="number" name="eage"></td>        
+            <td><span>enter valid age</span></td>
+        </tr>
+         <tr>
+            <td>contact Number</td>
+            <td><input type="tel" name="mno"></td>        
+            <td><span>enter mobile no</span></td>
+        </tr>
+        <tr>
+            <td>Gender</td>
+            <td><input type="radio" value="Female"name="gender">Female</td>  
+            <td><input type="radio" value="male"name="gender">Male</td>  <br>      
+        </tr>
+         <tr>
+            <td><label>Languages</label></td>
+            <td><input type="checkbox" value="c" name="language">C</td>  
+            <td><input type="checkbox" value="c++" name="language">CMP</td>
+            <td><input type="checkbox" value="java" name="language">java</td>
+            <td><input type="checkbox" value="py"  name="language">py</td>
+        </tr>
+        <tr>
+            <td><label>Countries</label></td>
+                <td>
+                       <select name="country">
+                       <option value="select country">select country</option>
+                       <option value="ind">India</option>
+                       <option value="us">us</option>
+                       <option value="uk">uk</option>
+                       <option value="UAE">UAE</option>
+             </select>
+             </td>
+            </tr>
+             <tr>
+                <td>Address</td>
+                <td>  
+             <textarea name="address" cols="" rows="">Enter Address
+             </textarea>
+            </td>
+             <tr>
+      <td colspan="3" style="text-align:center; padding-top:10px;">
+        <input type="submit" value="Register" onsubmit="register()">
+        <input type="reset" value="cancel" onreset="cancel()">
+      </td>
+    </tr>
+             
+    </form>
+</table>   
+    </body>
+</html>
+    

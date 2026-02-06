@@ -1,0 +1,27 @@
+p{
+    border: 20px solid green;
+    width:15%;
+    display:inline-block;
+    padding:25px;
+    border-radius: 0px 0px 30px;
+    margin:30px;
+    text-align: justify;
+    font-family: Times;
+    color:pink; 
+}   
+
+.c1{
+    background:linear-gradient(45deg,red,black);
+
+}
+#id1{
+    background:linear-gradient(360deg,blue,black);
+
+
+}
+.c2{
+    background:linear-gradient(360deg,yellow,grey);
+    
+
+}
+

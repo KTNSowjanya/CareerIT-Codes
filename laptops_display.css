@@ -1,0 +1,23 @@
+#laptops_parent,#TV_parent,#pods_parent{
+    display: flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items: center ;
+}
+#laptops_common,#TV_common,#pods_common{
+    border:2px solid green;
+    padding:30px;
+    text-align:center;
+    border-radius: 30px;
+}
+#laptops_common_img,#TV_common_img,#pods_common_img{
+    width:12vw;
+}
+#laptops_common:hover,#TV_common:hover,#pods_common:hover{
+    border: 2px solid red;
+}
+
+
+
+

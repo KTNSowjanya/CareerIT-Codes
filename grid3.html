@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid3</title>
+        <style>
+            body{
+                 display: flex;
+                 justify-content: center;   /* center horizontally */
+                 align-items: center;       /* center vertically */
+                 min-height: 100vh;
+}
+
+            *{
+                margin:0%;
+                padding:0px;
+                box-sizing: border-box;
+            }
+            .parent{
+                display:grid;
+                gap:10px;
+                grid-template-columns:  30% 30% 40%;
+                grid-template-rows:  10% 10% 80% ;
+                text-align: center;
+                color: orange;
+                height: 70vh;
+                width: auto;         
+                margin: auto;
+                padding:60px;
+                color:white;
+            }
+            .header{
+                border: 2px solid black;
+                border-radius: 10px;
+                background-color:orange;
+                grid-column: 1/4;
+                grid-row: 1/2; 
+            }
+            .search{
+                border: 2px solid black;
+                background-color: lightgreen;
+                grid-column: 1/3;
+                grid-row: 2/3;
+                width:auto;
+
+            }
+            .leftsidebar{
+                border: 2px solid black;
+                background-color: skyblue;
+                grid-column: 1/2;
+                grid-row: 3/4;
+                width:auto;
+
+            }
+             .middlecolumn{
+                border: 2px solid black;
+
+                background-color:violet;
+                grid-column: 2/3;
+                grid-row: 3/4;
+                width:auto;
+
+            }
+
+            .rightsidebar{
+            border: 2px solid black;
+
+               background-color:rgb(255, 98, 0);
+                grid-column: 3/4;
+                grid-row: 2/4;
+            }
+            
+         </style>
+    </head>
+    <body>
+
+         <div class="parent">
+            <div class="header">Header</div>
+            <div class="search">search</div>
+            <div class="leftsidebar">leftsidebar</div>
+            <div class="middlecolumn">middlecolumn</div>
+            <div class="rightsidebar">rightsidebar</div>
+            
+        </div>
+    </body>
+</html>
